@@ -10,6 +10,7 @@
     <body>
     <header>
         <h1>Duck Clicker by LaManu</h1>
+        <button class="dark-mode-btn">Mode Sombre</button>
         <hr>
 
         <p>Pour jouer il suffit tout simplement de cliquer sur le canard !</p>
@@ -24,37 +25,38 @@
     <main>
         <div class="duck">
             <img src="assets/img/canard.png" alt="Canard à cliquer">
-        </div>
+        </div class="power-auto">
+            <div>
+            <div class="power">
+                <p>
+                    Nombre de levels :
+                    <span class="power-level">0</span>
+                </p>
 
-        <div class="power">
-            <p>
-                Nombre de levels :
-                <span class="power-level">0</span>
-            </p>
+                <p>
+                    Puissance actuelle :
+                    <span class="power-value">1</span>
+                </p>
 
-            <p>
-                Puissance actuelle :
-                <span class="power-value">1</span>
-            </p>
+                <button class="bouton active">
+                    Augmenter la puissance
+                    <p class="price">Prix : 10</p>
+                </button>
+            </div>
 
-            <button class="bouton active">
-                Augmenter la puissance
-                <p class="price">Prix : 10</p>
-            </button>
-        </div>
+            <div class="auto-shop">
+                <h2>Boutique automatique</h2>
 
-        <div class="auto-shop">
-            <h2>Boutique automatique</h2>
+                <p>
+                    Auto Ducks :
+                    <span class="auto-count">0</span>
+                </p>
 
-            <p>
-                Auto Ducks :
-                <span class="auto-count">0</span>
-            </p>
-
-            <button class="auto-btn">
-                Acheter un Auto Duck
-                <p class="auto-price">Prix : 50</p>
-            </button>
+                <button class="auto-btn">
+                    Acheter un Auto Duck
+                    <p class="auto-price">Prix : <span class="auto-price-span">50</span></p>
+                </button>
+            </div>
         </div>
     </main>
     </body>

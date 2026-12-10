@@ -167,3 +167,52 @@ button.inactive {
     font-size: 0.85rem;
     font-weight: normal;
 }
+
+.dark-mode-btn {
+    background-color: #333;
+    color: white;
+    border: 2px solid #333;
+    cursor: pointer;
+    font-size: 0.9rem;
+    padding: 8px 15px;
+    margin-bottom: 5px;
+}
+
+.dark-mode-btn:hover {
+    background-color: #555;
+    border-color: #555;
+}
+
+body.dark-mode {
+    background-color: #18141e;
+    color: #f0ebf7;
+}
+
+body.dark-mode .power,
+body.dark-mode .auto-shop {
+    background-color: #251f2e;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode .dark-mode-btn {
+    background-color: #f8f6fc;
+    color: #18141e;
+    border-color: #f8f6fc;
+}
+
+body.dark-mode button.active:hover,
+body.dark-mode .bouton:hover,
+body.dark-mode .auto-btn:hover {
+    background-color: #251f2e;
+    color: #c490f0;
+}
+
+.auto-shop{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    padding: 12px 20px;
+}

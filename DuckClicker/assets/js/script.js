@@ -43,3 +43,43 @@ function toggleButton() {
         btn.style.pointerEvents = "all";
 }
 
+const spanAutoCount = document.querySelector(".auto-count");
+const spanAutoPrice = document.querySelector(".auto-price-span");
+const autoBtn = document.querySelector(".auto-btn");
+let autoDucks = 0;
+let prixAutoDuck = 50;
+let puissanceAuto = 0;
+
+autoBtn.addEventListener("click", acheterAutoDuck);
+
+function acheterAutoDuck() {
+    if (points >= prixAutoDuck) {
+        points -= prixAutoDuck;
+        autoDucks += 1;
+        puissanceAuto = 5 + (autoDucks ** 1.6);
+        prixAutoDuck = 50 + (autoDucks ** 2.1);
+        spanPoints.textContent = Math.floor(points);
+        spanAutoCount.textContent = autoDucks;
+        spanAutoPrice.textContent = Math.floor(prixAutoDuck);
+    }
+}
+
+setInterval(() => {
+    if (autoDucks > 0) {
+        points += puissanceAuto;
+        spanPoints.textContent = Math.floor(points);
+    }
+}, 1000);
+
+const darkModeBtn = document.querySelector(".dark-mode-btn");
+
+darkModeBtn.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+
+    // Change le texte du bouton selon le mode actif
+    if (document.body.classList.contains("dark-mode")) {
+        darkModeBtn.textContent = "Mode Clair";
+    } else {
+        darkModeBtn.textContent = "Mode Sombre";
+    }
+});
