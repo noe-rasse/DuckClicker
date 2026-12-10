@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="assets/css/style.css" />
+        <title>Duck Clicker</title>
+        <script src="./assets/js/script.js" defer></script>
+    </head>
+    <body>
+    <header>
+        <h1>Duck Clicker by LaManu</h1>
+        <hr>
+
+        <p>Pour jouer il suffit tout simplement de cliquer sur le canard !</p>
+        <p>Avec les améliorations vous pouvez augmenter votre force de clic.</p>
+
+        <p>
+            Vos cannetons actuels :
+            <span class="points">0</span>
+        </p>
+    </header>
+
+    <main>
+        <div class="duck">
+            <img src="assets/img/canard.png" alt="Canard à cliquer">
+        </div>
+
+        <div class="power">
+            <p>
+                Nombre de levels :
+                <span class="power-level">0</span>
+            </p>
+
+            <p>
+                Puissance actuelle :
+                <span class="power-value">1</span>
+            </p>
+
+            <button class="bouton active">
+                Augmenter la puissance
+                <p class="price">Prix : 10</p>
+            </button>
+        </div>
+
+        <div class="auto-shop">
+            <h2>Boutique automatique</h2>
+
+            <p>
+                Auto Ducks :
+                <span class="auto-count">0</span>
+            </p>
+
+            <button class="auto-btn">
+                Acheter un Auto Duck
+                <p class="auto-price">Prix : 50</p>
+            </button>
+        </div>
+    </main>
+    </body>
+</html>

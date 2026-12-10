@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f6fc;
+    color: #333;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    min-height: 30vh;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #9657C8;
+}
+
+hr {
+    width: 200px;
+    height: 3px;
+    background-color: #9657C8;
+    border: none;
+    border-radius: 5px;
+}
+
+header p {
+    max-width: 600px;
+}
+
+main {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.duck {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.duck img {
+    width: 250px;
+    transition: transform 0.15s ease;
+    user-select: none;
+}
+
+.duck img:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+.duck img:active {
+    transform: scale(0.95);
+}
+
+.power {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.points,
+.power-value,
+.power-level {
+    color: #9657C8;
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+button {
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+button.active {
+    background-color: #9657C8;
+    color: white;
+    border: 2px solid #9657C8;
+}
+
+button.active:hover {
+    background-color: white;
+    color: #9657C8;
+    cursor: pointer;
+}
+
+button.inactive {
+    background-color: #cbb4de;
+    color: white;
+    border: 2px solid #cbb4de;
+    cursor: not-allowed;
+}
+
+.price {
+    margin-top: 5px;
+    font-size: 0.9rem;
+}
+
+.bouton,
+.auto-btn {
+    background-color: #9657C8;
+    color: white;
+    border: 2px solid #9657C8;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 220px;
+}
+
+.bouton:hover,
+.auto-btn:hover {
+    background-color: white;
+    color: #9657C8;
+    transform: translateY(-2px);
+}
+
+.bouton:active,
+.auto-btn:active {
+    transform: scale(0.97);
+}
+
+.inactive,
+.auto-btn:disabled {
+    background-color: #cbb4de;
+    border-color: #cbb4de;
+    color: white;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.inactive:hover,
+.auto-btn:disabled:hover {
+    background-color: #cbb4de;
+    color: white;
+    transform: none;
+}
+
+.price,
+.auto-price {
+    margin-top: 5px;
+    font-size: 0.85rem;
+    font-weight: normal;
+}
