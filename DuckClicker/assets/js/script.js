@@ -75,8 +75,6 @@ const darkModeBtn = document.querySelector(".dark-mode-btn");
 
 darkModeBtn.addEventListener("click", () => {
     document.body.classList.toggle("dark-mode");
-
-    // Change le texte du bouton selon le mode actif
     if (document.body.classList.contains("dark-mode")) {
         darkModeBtn.textContent = "Mode Clair";
     } else {
